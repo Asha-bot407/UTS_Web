@@ -1,0 +1,67 @@
+body{
+    background-color: #0f0f0f;
+    color: white;
+}
+
+/*navbar*/
+
+.navbar{
+    background-color: #151515 !important;
+    border-bottom: 2px solid #00ff99;
+}
+
+.navbar-brand{
+    color: #00ff99 !important;
+}
+
+.nav-link{
+    color: white !important;
+    transition: 0.3s;
+}
+
+.nav-link:hover{
+    color: #00ff99 !important;
+}
+
+/*Skills*/
+
+#skills{
+    min-height: 70vh;
+}
+
+.skill-card{
+    background-color: #1a1a1a;
+    color: white;
+    border: 1px solid #2a2a2a;
+    transition: 0.3s;
+}
+
+.skill-card:hover{
+    transform: translateY(-10px);
+    border-color: #00ff99;
+    box-shadow: 0 0 15px rgba(0,255,153,0.3);
+}
+
+/*Projects*/
+
+#projects h2{
+    font-weight: 700;
+}
+
+.skill-card{
+    background: #151515;
+    border: 1px solid #222;
+    transition: .3s;
+}
+
+.skill-card:hover{
+    transform: translateY(-10px);
+    border-color: #00ff99;
+    box-shadow: 0 0 20px rgba(0,255,153,.25);
+}
+
+/*contact*/
+
+#contact i{
+    color: #00ff99;
+}
